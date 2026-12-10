@@ -6,8 +6,8 @@ Various solutions to [Rosalind](https://rosalind.info/).
 |---|---|---|
 |Ada|Complete|263|
 |Assembly|Complete|263|
-|C|Incomplete|47|
-|C|Complete|216|
+|C|Incomplete|44|
+|C|Complete|219|
 |C#|Incomplete|210|
 |C#|Complete|53|
 |C++|Incomplete|218|
