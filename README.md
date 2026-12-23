@@ -6,10 +6,9 @@ Various solutions to [Rosalind](https://rosalind.info/).
 |---|---|---|
 |Ada|Complete|263|
 |Assembly|Complete|263|
-|C|Incomplete|2|
-|C|Complete|261|
-|C#|Incomplete|210|
-|C#|Complete|53|
+|C|Complete|263|
+|C#|Incomplete|209|
+|C#|Complete|54|
 |C++|Incomplete|218|
 |C++|Complete|45|
 |Cobol|Incomplete|215|
